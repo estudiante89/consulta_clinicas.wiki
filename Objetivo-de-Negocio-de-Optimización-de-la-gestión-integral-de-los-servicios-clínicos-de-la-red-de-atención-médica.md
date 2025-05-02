@@ -82,7 +82,7 @@ Análisis y reportes:
 
 
 
-Requerimientos No Funcionales
+## Requerimientos No Funcionales
 Seguridad:
 
 
