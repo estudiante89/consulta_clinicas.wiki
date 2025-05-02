@@ -83,7 +83,7 @@ se  optimizaria la gestión integral de los servicios clínicos de la red de ate
 
 
 # Requerimientos No Funcionales
-Seguridad:
+### Seguridad:
 
 
 -Autenticación segura (idealmente con autenticación multifactor).
@@ -98,13 +98,13 @@ Seguridad:
 -Gestión del consentimiento informado.
 
 
-Escalabilidad:
+### Escalabilidad:
 
 
 -Soporte para múltiples sedes y crecimiento de usuarios sin pérdida de rendimiento.
 
 
-Disponibilidad y rendimiento:
+### Disponibilidad y rendimiento:
 
 
 -Alta disponibilidad para usuarios en todo momento.
@@ -113,7 +113,7 @@ Disponibilidad y rendimiento:
 -Respuesta rápida en operaciones críticas como reservas y acceso a historiales.
 
 
-Mantenibilidad:
+### Mantenibilidad:
 
 
 -Código modular y reutilizable con buenas prácticas de desarrollo en TypeScript.
@@ -122,13 +122,13 @@ Mantenibilidad:
 -Uso de Angular en frontend y Nest.js en backend para facilitar el mantenimiento.
 
 
-Compatibilidad y portabilidad:
+### Compatibilidad y portabilidad:
 
 
 -Interfaz web accesible desde distintos dispositivos y navegadores modernos.
 
 
-Trazabilidad:
+### Trazabilidad:
 
 
 -Registro detallado y recuperable de todas las acciones críticas del sistema.
@@ -145,28 +145,28 @@ Cumplimiento normativo:
 Seguridad: Control de acceso, autenticación robusta, privacidad de la información clínica.
 
 
-Usabilidad: Interfaz intuitiva para pacientes, médicos y administradores.
+### Usabilidad: Interfaz intuitiva para pacientes, médicos y administradores.
 
 
-Escalabilidad: Soporte para expansión geográfica y aumento de usuarios.
+### Escalabilidad: Soporte para expansión geográfica y aumento de usuarios.
 
 
-Mantenibilidad: Código limpio, modular y documentado (gracias a TypeScript y arquitectura modular).
+### Mantenibilidad: Código limpio, modular y documentado (gracias a TypeScript y arquitectura modular).
 
 
-Disponibilidad: Servicio estable con alta disponibilidad.
+### Disponibilidad: Servicio estable con alta disponibilidad.
 
 
-Trazabilidad: Registro completo de actividades para auditoría y análisis.
+### Trazabilidad: Registro completo de actividades para auditoría y análisis.
 
 
-Interoperabilidad: Posibilidad de integrar con otros sistemas clínicos o plataformas de datos.
+### Interoperabilidad: Posibilidad de integrar con otros sistemas clínicos o plataformas de datos.
 
 
-Eficiencia: Optimización del uso de recursos, tiempos de respuesta rápidos.
+### Eficiencia: Optimización del uso de recursos, tiempos de respuesta rápidos.
 
 
-Confiabilidad: Comportamiento predecible y sin errores bajo condiciones normales.
+### Confiabilidad: Comportamiento predecible y sin errores bajo condiciones normales.
 
 
 
