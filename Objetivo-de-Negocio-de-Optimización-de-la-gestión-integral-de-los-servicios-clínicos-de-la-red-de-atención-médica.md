@@ -134,7 +134,7 @@ se  optimizaria la gestión integral de los servicios clínicos de la red de ate
 -Registro detallado y recuperable de todas las acciones críticas del sistema.
 
 
-Cumplimiento normativo:
+### Cumplimiento normativo:
 
 
 -Alineación con leyes y normativas de protección de datos (como HIPAA o GDPR, según país).
@@ -145,7 +145,7 @@ Cumplimiento normativo:
 Seguridad: Control de acceso, autenticación robusta, privacidad de la información clínica.
 
 
-###Usabilidad: Interfaz intuitiva para pacientes, médicos y administradores.
+Usabilidad: Interfaz intuitiva para pacientes, médicos y administradores.
 
 
 Escalabilidad: Soporte para expansión geográfica y aumento de usuarios.
