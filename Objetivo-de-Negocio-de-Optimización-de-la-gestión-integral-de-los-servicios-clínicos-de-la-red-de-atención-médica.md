@@ -145,28 +145,28 @@ Cumplimiento normativo:
 Seguridad: Control de acceso, autenticación robusta, privacidad de la información clínica.
 
 
-### Usabilidad: Interfaz intuitiva para pacientes, médicos y administradores.
+###Usabilidad: Interfaz intuitiva para pacientes, médicos y administradores.
 
 
-### Escalabilidad: Soporte para expansión geográfica y aumento de usuarios.
+Escalabilidad: Soporte para expansión geográfica y aumento de usuarios.
 
 
-### Mantenibilidad: Código limpio, modular y documentado (gracias a TypeScript y arquitectura modular).
+Mantenibilidad: Código limpio, modular y documentado (gracias a TypeScript y arquitectura modular).
 
 
-### Disponibilidad: Servicio estable con alta disponibilidad.
+Disponibilidad: Servicio estable con alta disponibilidad.
 
 
-### Trazabilidad: Registro completo de actividades para auditoría y análisis.
+Trazabilidad: Registro completo de actividades para auditoría y análisis.
 
 
-### Interoperabilidad: Posibilidad de integrar con otros sistemas clínicos o plataformas de datos.
+Interoperabilidad: Posibilidad de integrar con otros sistemas clínicos o plataformas de datos.
 
 
-### Eficiencia: Optimización del uso de recursos, tiempos de respuesta rápidos.
+Eficiencia: Optimización del uso de recursos, tiempos de respuesta rápidos.
 
 
-### Confiabilidad: Comportamiento predecible y sin errores bajo condiciones normales.
+Confiabilidad: Comportamiento predecible y sin errores bajo condiciones normales.
 
 
 
