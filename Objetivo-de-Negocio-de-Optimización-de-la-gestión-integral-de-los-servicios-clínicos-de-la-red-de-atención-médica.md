@@ -1,7 +1,7 @@
 
 se  optimizaria la gestión integral de los servicios clínicos de la red de atención médica, facilitando la reserva de citas, atención médica (presencial y remota), seguimiento del estado de salud de los pacientes, gestión del personal y sedes, garantizando trazabilidad, seguridad de la información y soporte para la toma de decisiones estratégicas mediante análisis de datos.
 
-Requerimientos Funcionales
+## Requerimientos Funcionales
 Gestión de usuarios:
 
 
@@ -141,7 +141,7 @@ Cumplimiento normativo:
 
 
 
-Atributos de Calidad
+## Atributos de Calidad
 Seguridad: Control de acceso, autenticación robusta, privacidad de la información clínica.
 
 
