@@ -11,14 +11,14 @@ se  optimizaria la gestión integral de los servicios clínicos de la red de ate
 -Asignación de roles y permisos diferenciados por tipo de usuario.
 
 
-Gestión de pacientes:
+### Gestión de pacientes:
 
 
 -Registro y actualización de datos personales, contacto, historial médico y cobertura de salud.
 -Visualización del historial clínico personal.
 
 
-Gestión de profesionales de salud:
+### Gestión de profesionales de salud:
 
 
 -Registro de datos profesionales (especialidad, licencia, horario y consultorios asignados).
@@ -27,7 +27,7 @@ Gestión de profesionales de salud:
 -Acceso a historiales clínicos y generación de prescripciones.
 
 
-Agenda y reservas:
+### Agenda y reservas:
 
 
 -Reserva de citas médicas por parte de pacientes con motivo, modalidad (presencial/remota), profesional y horario.
@@ -39,7 +39,7 @@ Agenda y reservas:
 -Visualización de disponibilidad por parte de los pacientes y el personal administrativo.
 
 
-Atenciones médicas:
+### Atenciones médicas:
 
 
 -Registro de información clínica durante consultas (diagnósticos, exámenes, observaciones).
@@ -51,7 +51,7 @@ Atenciones médicas:
 -Registro completo de atenciones remotas con verificación de identidad y consentimiento.
 
 
-Gestión administrativa:
+### Gestión administrativa:
 
 
 -Configuración de horarios, consultorios, usuarios y sedes.
@@ -60,19 +60,19 @@ Gestión administrativa:
 -Supervisión de la operación diaria.
 
 
-Gestión documental:
+### Gestión documental:
 
 
 -Almacenamiento y acceso controlado a historiales clínicos, recetas y otros documentos.
 
 
-Trazabilidad y auditoría:
+### Trazabilidad y auditoría:
 
 
 -Registro de actividad de todos los usuarios para fines legales y de auditoría.
 
 
-Análisis y reportes:
+### Análisis y reportes:
 
 
 -Generación de reportes basados en datos operativos y simulaciones.
